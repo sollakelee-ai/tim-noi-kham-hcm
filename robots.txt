@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sollakelee-ai.github.io/tim-noi-kham-hcm/sitemap.xml
