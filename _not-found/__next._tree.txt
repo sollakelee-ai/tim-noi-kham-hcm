@@ -1,0 +1,4 @@
+:HL["/tim-noi-kham-hcm/_next/static/chunks/0mht-96euh89u.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"j7J_z4o4ccjZbxBri1i4s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

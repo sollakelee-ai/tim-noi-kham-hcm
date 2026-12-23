@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/tim-noi-kham-hcm/_next/static/chunks/3ut36f00215gc.js"
+3:"/tim-noi-kham-hcm/_next/static/chunks/1-kpfmssm6r3d.js"
+4:I[84006,["$2","$3"],"ThanhDau"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:"/tim-noi-kham-hcm/_next/static/chunks/2qpczf2632cfk.js"
+8:I[24940,["$2","$3","$7"],"TrangKhongCo"]
+f:"/tim-noi-kham-hcm/_next/static/chunks/2co09xk2c84jf.js"
+10:I[63964,["$2","$3","$f"],"TrangGopY"]
+11:I[97367,["$2","$3"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:I[27201,["$2","$3"],"IconMark"]
+:HL["/tim-noi-kham-hcm/_next/static/chunks/0mht-96euh89u.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"mx-auto flex w-full max-w-[640px] flex-1 flex-col gap-5 px-4 py-6","children":["$","$L10",null,{}]}],[["$","script","script-0",{"src":"/tim-noi-kham-hcm/_next/static/chunks/2co09xk2c84jf.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+b:[["children",{"s":"gop-y","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tim-noi-kham-hcm/_next/static/chunks/0mht-96euh89u.css","precedence":"next"}],["$","script","script-0",{"src":"/tim-noi-kham-hcm/_next/static/chunks/3ut36f00215gc.js","async":true}],["$","script","script-1",{"src":"/tim-noi-kham-hcm/_next/static/chunks/1-kpfmssm6r3d.js","async":true}]],["$","html",null,{"lang":"vi","className":"E1ao6G_variable h-full antialiased","children":["$","body",null,{"className":"flex min-h-full flex-col font-sans","children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex w-full max-w-[640px] flex-1 flex-col gap-5 px-4 py-6","children":["$","$L8",null,{}]}],[]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c4a6e"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Báo sai, góp ý | Feedback | Tìm nơi khám chữa bệnh TP.HCM"}],["$","meta","1",{"name":"description","content":"Báo địa chỉ, vị trí, số điện thoại sai hay nơi đã đóng cửa trên trang tìm nơi khám chữa bệnh TP.HCM."}],["$","meta","2",{"name":"application-name","content":"Tìm nơi khám chữa bệnh TP.HCM"}],["$","link","3",{"rel":"manifest","href":"/tim-noi-kham-hcm/manifest.webmanifest"}],["$","meta","4",{"name":"referrer","content":"no-referrer"}],["$","link","5",{"rel":"canonical","href":"https://sollakelee-ai.github.io/tim-noi-kham-hcm/gop-y/"}],["$","meta","6",{"name":"format-detection","content":"telephone=no"}],["$","meta","7",{"property":"og:title","content":"Tìm nơi khám chữa bệnh TP.HCM"}],["$","meta","8",{"property":"og:description","content":"Tìm bệnh viện, phòng khám được cấp phép gần bạn tại TP.HCM theo tên, địa chỉ, bệnh hoặc triệu chứng. Dữ liệu Sở Y tế, miễn phí, không quảng cáo, không thu thập dữ liệu sức khoẻ. Có tiếng Anh."}],["$","meta","9",{"property":"og:url","content":"https://sollakelee-ai.github.io/tim-noi-kham-hcm/gop-y/"}],["$","meta","10",{"property":"og:site_name","content":"Tìm nơi khám chữa bệnh TP.HCM"}],["$","meta","11",{"property":"og:locale","content":"vi_VN"}],["$","meta","12",{"property":"og:image","content":"https://sollakelee-ai.github.io/tim-noi-kham-hcm/og.png"}],["$","meta","13",{"property":"og:image:width","content":"1200"}],["$","meta","14",{"property":"og:image:height","content":"630"}],["$","meta","15",{"property":"og:image:alt","content":"Tìm nơi khám chữa bệnh TP.HCM: gần nhất, đúng chuyên khoa"}],["$","meta","16",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Tìm nơi khám chữa bệnh TP.HCM"}],["$","meta","20",{"name":"twitter:description","content":"Tìm bệnh viện, phòng khám được cấp phép gần bạn tại TP.HCM theo tên, địa chỉ, bệnh hoặc triệu chứng. Dữ liệu Sở Y tế, miễn phí, không quảng cáo, không thu thập dữ liệu sức khoẻ. Có tiếng Anh."}],["$","meta","21",{"name":"twitter:image","content":"https://sollakelee-ai.github.io/tim-noi-kham-hcm/og.png"}],["$","link","22",{"rel":"icon","href":"/tim-noi-kham-hcm/favicon.ico?favicon.04r8c1y8b4c31.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","23",{"rel":"icon","href":"/tim-noi-kham-hcm/icon.svg?icon.2i9z_ui6oicmy.svg","sizes":"any","type":"image/svg+xml"}],["$","link","24",{"rel":"apple-touch-icon","href":"/tim-noi-kham-hcm/apple-icon.png?apple-icon.34534p01fz1xr.png","sizes":"180x180","type":"image/png"}],["$","$L19","25",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$a"}},"u":"$@1b","b":"j7J_z4o4ccjZbxBri1i4s"}
+13:null
+a:300
+1b:true
+a:C
+c:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+14:"$undefined"
